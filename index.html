@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy 8th Monthsary 💖 Hazel Gwynne</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fcefee;
+      color: #333;
+      text-align: center;
+      overflow-x: hidden;
+    }
+    header {
+      background: #d6336c;
+      color: white;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+      position: relative;
+      z-index: 2;
+    }
+    section {
+      padding: 30px;
+      position: relative;
+      z-index: 2;
+    }
+    h2 {
+      color: #d6336c;
+      margin-bottom: 15px;
+    }
+    .love-letter {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 15px;
+      max-width: 600px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: left;
+      position: relative;
+      z-index: 2;
+    }
+    iframe {
+      width: 80%;
+      height: 400px;
+      border: none;
+      border-radius: 12px;
+      margin: 20px 0;
+      position: relative;
+      z-index: 2;
+    }
+    #countup {
+      font-size: 22px;
+      font-weight: bold;
+      color: #d6336c;
+      margin-top: 10px;
+    }
+    footer {
+      background: #d6336c;
+      color: white;
+      padding: 10px;
+      margin-top: 30px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Floating Hearts */
+    .heart {
+      position: fixed;
+      bottom: -50px;
+      font-size: 24px;
+      color: #d6336c;
+      animation: floatUp 6s linear infinite;
+      z-index: 1;
+      opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>💖 Happy 8th Monthsary Hazel Gwynne 💖</header>
+
+  <!-- Love Letter -->
+  <section>
+    <h2>My Love Letter</h2>
+    <div class="love-letter">
+      <p>To my dearest <b>Hazel Gwynne</b>,</p>
+      <p>Happy <b>8th Monthsary</b>, my love! Every day with you is a blessing, and these past 8 months have been the most beautiful part of my life. 💕</p>
+      <p>You are my happiness, my strength, and my forever. Thank you for always being there for me and for loving me unconditionally.</p>
+      <p>I promise to continue loving you endlessly, through every high and low, until the end of time. 💖</p>
+      <p>Forever yours,</p>
+      <p><b>Your Love</b></p>
+      <p><i>Since January 18, 2025 💕</i></p>
+      <div id="countup">Loading...</div>
+    </div>
+  </section>
+
+  <!-- Video -->
+  <section>
+    <h2>Our Special Video</h2>
+    <iframe src="https://drive.google.com/file/d/1gA7TaaoZwKz1qXxA52dP8-WQut0Npwa6/preview" allow="autoplay" allowfullscreen></iframe>
+  </section>
+
+  <footer>Made with ❤️ for <b>Hazel Gwynne</b> | 8th Monthsary | Since Jan 18, 2025</footer>
+
+  <script>
+    // Countup Timer
+    function updateCountup() {
+      const startDate = new Date("Jan 18, 2025 00:00:00").getTime();
+      const now = new Date().getTime();
+      const distance = now - startDate;
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById("countup").innerHTML =
+        days + " Days " + hours + " Hours " + minutes + " Minutes " + seconds + " Seconds together 💕";
+    }
+
+    setInterval(updateCountup, 1000);
+    updateCountup();
+
+    // Floating Hearts Generator
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "💖";
+
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 20 + "px";
+      heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }
+
+    setInterval(createHeart, 500);
+  </script>
+</body>
+</html>
